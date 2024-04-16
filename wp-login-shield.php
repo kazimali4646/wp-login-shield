@@ -2,7 +2,7 @@
 /**
  * Plugin Name:       WP Login Shield
  * Description:       Limits failed login attempts per IP, hides login error details and can turn off XML-RPC.
- * Version:           1.1.0
+ * Version:           1.1.1
  * Requires at least: 6.0
  * Requires PHP:      7.4
  * Author:            Kazim Ali
@@ -12,7 +12,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-define( 'WPLS_VERSION', '1.1.0' );
+define( 'WPLS_VERSION', '1.1.1' );
 define( 'WPLS_OPTION', 'wpls_settings' );
 
 function wpls_settings() {

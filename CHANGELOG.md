@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.1 - 2024-04-16
+
+- Tested with WordPress 6.5
+
 ## 1.1.0 - 2024-02-28
 
 - Email the admin on lockout
