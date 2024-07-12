@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.2 - 2024-07-12
+
+- Show remaining lockout minutes in the error
+
 ## 1.1.1 - 2024-04-16
 
 - Tested with WordPress 6.5
