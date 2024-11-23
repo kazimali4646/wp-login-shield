@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.5 - 2024-11-23
+
+- Tested with WordPress 6.7
+
 ## 1.1.4 - 2024-10-01
 
 - Clamp attempts and lockout length to sane limits

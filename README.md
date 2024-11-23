@@ -30,7 +30,7 @@ add_filter( 'wpls_client_ip', function ( $ip ) {
 ## Requirements
 
 - Requires: WordPress 6.0+, PHP 7.4+
-- Tested up to: WordPress 6.6
+- Tested up to: WordPress 6.7
 
 ## License
 
