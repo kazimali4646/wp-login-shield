@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.6 - 2025-04-02
+
+- Only trust REMOTE_ADDR by default, add wpls_client_ip filter
+
 ## 1.1.5 - 2024-11-23
 
 - Tested with WordPress 6.7
