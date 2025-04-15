@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.7 - 2025-04-15
+
+- Remove X-Pingback header when XML-RPC is off
+
 ## 1.1.6 - 2025-04-02
 
 - Only trust REMOTE_ADDR by default, add wpls_client_ip filter
