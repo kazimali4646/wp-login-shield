@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.8 - 2025-05-03
+
+- Tested with WordPress 6.8
+
 ## 1.1.7 - 2025-04-15
 
 - Remove X-Pingback header when XML-RPC is off
