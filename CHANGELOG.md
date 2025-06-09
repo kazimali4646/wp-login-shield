@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.9 - 2025-06-09
+
+- Validate allowlist entries as IP addresses
+
 ## 1.1.8 - 2025-05-03
 
 - Tested with WordPress 6.8
